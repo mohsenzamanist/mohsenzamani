@@ -1,0 +1,12 @@
+.header {
+  color: blue;
+}
+
+.img {
+  width: 30%;
+}
+
+.center_img {
+  width: 100%;
+  text-align: center;
+}
